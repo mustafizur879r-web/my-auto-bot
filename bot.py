@@ -18,8 +18,8 @@ from telegram.ext import (
 # যদি লোকাল কম্পিউটারে রান করেন, তবে সরাসরি স্ট্রিং বসাতে পারেন, 
 # কিন্তু Render এর জন্য os.getenv ব্যবহার করা নিরাপদ।
 TOKEN = os.getenv("BOT_TOKEN", "8197657082:AAFZKLDLaZuN4FUDi-YA2kCzAzQOiU0om9Q")
-CHANNEL_ID = os.getenv("CHANNEL_ID", "@autopost771")
-ADMIN_ID = int(os.getenv("ADMIN_ID", "7137793215"))
+CHANNEL_ID = os.getenv("CHANNEL_ID", "@TECH_BD_BY_MUSTAFIZUR")
+ADMIN_ID = int(os.getenv("ADMIN_ID", "8253965718"))
 
 # ------ ডাটাবেস সেটআপ ------
 conn = sqlite3.connect('schedule_bot.db', check_same_thread=False)
